@@ -48,7 +48,7 @@
 
 ### Light
 * ID: 11
-* Info: I really don't know.
+* Info: A lamp. There's no lighting in this game though...
 
 ### Fire
 * ID: 12
