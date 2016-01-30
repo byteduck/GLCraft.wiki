@@ -56,4 +56,6 @@ So you're probably wondering how you can actually export your plugin for distrib
 * Then, in the "Bin Folder" space, click the browse button, and navigate to the bin folder of your plugin's project folder and select it. (This is where all of the compiled class files are.) 
 * Then, select the output directory.
 * Click build. The plugin will be outputted to [Selected directory]/[Name of plugin].glcp.
-* You can now add it to GLCraft using the plugin manager! Please note that .glcp files cannot be added directly to the plugins folder in the GLCraft folder and must be added using the plugin manager.
+* You can now add it to GLCraft using the plugin manager!
+
+Please note that .glcp files cannot be added directly to the plugins folder in the GLCraft folder and must be added using the plugin manager.
