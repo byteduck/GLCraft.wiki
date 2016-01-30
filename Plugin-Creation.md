@@ -30,3 +30,11 @@ Your class should now look like this:
 	}
 
 # Adding tiles
+
+In order to register tiles in your plugin, you will not be using the Tile class, but rather the PluginTile class so that you do not have to worry about id collision with other plugins.
+
+* Create a new class somewhere called whatever you want and make it extend PluginTile.
+* Make sure to override the getName method to assign a name to your block. This will work best if the name does not have spaces.
+* You can override any method in Tile.class (As PluginTile extends Tile.class to customize your tile.
+
+As this API is in early stages, there is currently no way to make your tile generate naturally in the world, and as there is no crafting system, you cannot make it craftable.
