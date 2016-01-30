@@ -5,13 +5,13 @@
 
 # Getting Started
 * Create a package called whatever you want. (In this tutorial it will be net.codepixl.ExamplePlugin)
-* Then, create a class in it called whatever you want. (In this tutorial it will be called main.)
+* Then, create a class in it called whatever you want. (In this tutorial it will be called MainPlugin.)
 * Make that class implement Plugin.
-* Then add the `public static void main(String[] args)` method to it. This will be used to compile it.
+* Then add the `public static void main(String[] args)` method to it. Inside it, put `GLCraft.devEnvironment(new YOURCLASSHERE());`
 
 Your class should now look like this:
 
-	public class main implements Plugin{
+	public class MainPlugin implements Plugin{
 	
 		@Override
 		public void init() {
@@ -19,7 +19,7 @@ Your class should now look like this:
 		}
 		
 		public static void main(String[] args){
-			GLCraft.devEnvironment(new main());
+			GLCraft.devEnvironment(new MainPlugin());
 		}
 	
 		@Override
