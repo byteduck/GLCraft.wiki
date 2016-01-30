@@ -35,6 +35,7 @@ In order to register tiles in your plugin, you will not be using the Tile class,
 
 * Create a new class somewhere called whatever you want and make it extend PluginTile.
 * Make sure to override the getName method to assign a name to your block. This will work best if the name does not have spaces.
-* You can override any method in Tile.class (As PluginTile extends Tile.class to customize your tile.
+* You can override any method in Tile.class (As PluginTile extends Tile.class) to customize your tile.
+* To register the tile, in your main class of your plugin, add this line: `GLCraft.getGLCraft().getPluginManager().addTile(new YOURTILECLASSHERE());`
 
 As this API is in early stages, there is currently no way to make your tile generate naturally in the world, and as there is no crafting system, you cannot make it craftable.
