@@ -19,7 +19,7 @@ Your class should now look like this:
 		}
 		
 		public static void main(String[] args){
-                    GLCraft.main(new String{});
+			GLCraft.main(args);
 		}
 	
 		@Override
