@@ -1,7 +1,11 @@
 # Preparing
-* Open your Java IDE of choice (preferably Eclipse) and create a new project.
+* Open eclipse and create a new project.
 * Download the GLCraft development kit from here: [Insert Link]
-* Add all of the jars in the **ROOT DIRECTORY** of the zip folder to the classpath.
+* Add all of the jars in the **ROOT DIRECTORY** of the zip folder to the classpath. (To do this, copy these jars into the root directory of your project and then right click your project, then go to Properties > Java Build Path > Libraries and add them.)
+
+Now for the lwjgl natives. GLCraft will NOT run without these.
+
+* In the GLCraft dev kit, there should be a folder titled "natives". Copy the natives folder to the root directory of your project. Then right click your project, click properties, click Java Build Path, click Libraries, then find lwjgl.jar and click the arrow next to it. Click Native Library Location, and on the right click edit. Click "workspace" and then navigate to the natives folder you just copied over and select it.
 
 # Getting Started
 * Create a package called whatever you want. (In this tutorial it will be net.codepixl.ExamplePlugin)
