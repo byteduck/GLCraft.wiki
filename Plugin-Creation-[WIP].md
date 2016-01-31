@@ -5,7 +5,7 @@
 
 Now for the lwjgl natives. GLCraft will NOT run without these.
 
-* In the GLCraft dev kit, there should be a folder titled "natives". Copy the natives folder to the root directory of your project. Then right click your project, click properties, click Java Build Path, click Libraries, then find lwjgl.jar and click the arrow next to it. Click Native Library Location, and on the right click edit. Click "workspace" and then navigate to the natives folder you just copied over and select it.
+* In the GLCraft dev kit, there should be a folder titled "natives". Copy the natives folder to the root directory of your project. Then right click your project, click properties, click Java Build Path, click Libraries, then find lwjgl.jar and click the arrow next to it. Click Native Library Location, and on the right click edit. Click "workspace" and then navigate to the natives folder you just copied over and select it. Then click okay, and then apply.
 
 # Getting Started
 * Create a package called whatever you want. (In this tutorial it will be net.codepixl.ExamplePlugin)
