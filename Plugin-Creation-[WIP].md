@@ -47,11 +47,50 @@ In order to register tiles in your plugin, you will not be using the Tile class,
 * Create a new class somewhere called whatever you want and make it extend PluginTile.
 * Make sure to override the getName method to assign a name to your block. This will work best if the name does not have spaces.
 * You can override any method in Tile.class (As PluginTile extends Tile.class) to customize your tile.
-* To register the tile, in your main class of your plugin, add this line in the init method: `GLCraft.getGLCraft().getPluginManager().addTile(new YOURTILECLASSHERE());`
+* To register the tile, in your main class of your plugin add a public variable for your tile, and add this line in the init method:
+
+`GLCraft.getGLCraft().getPluginManager().addTile(myTile);`
+
+Your class should now look like this:
+
+	public class Main implements Plugin{
+	
+		@Override
+		public void init() {
+                    asd
+		}
+		
+		public static void main(String[] args){
+			GLCraft.devEnvironment(new Main());
+		}
+	
+		@Override
+		public void update() {
+
+		}
+	
+	}
 
 # Adding crafting recipes
 
-[wip]
+To add a crafting recipe, in your init() method, add this:
+
+` CraftingManager.addRecipe(a,b,c,d,r) `
+
+Where a,b,c,d and r are all ItemStacks, and the recipe will look like this:
+
+| **A** | **B** |
+|---|---|
+| **C** | **D** |
+
+makes
+
+| **R** |
+|:-:|
+
+If you do not want an item in a slot, just do `new ItemStack();`.
+
+To make an ItemStack with an item, do `new ItemStack(Item.ANITEMHERE)`
 
 # Exporting your plugin
 
@@ -65,3 +104,4 @@ So you're probably wondering how you can actually export your plugin for distrib
 * You can now add it to GLCraft using the plugin manager!
 
 Please note that .glcp files cannot be added directly to the plugins folder in the GLCraft folder and must be added using the plugin manager.
+***
