@@ -46,7 +46,7 @@ In order to register tiles in your plugin, you will not be using the Tile class,
 
 * Create a new class somewhere called whatever you want and make it extend PluginTile.
 * Make sure to override the getName method to assign a name to your block. This will work best if the name does not have spaces.
-* You can override any method in Tile.class (As PluginTile extends Tile.class) to customize your tile.
+* You can override any method in Tile.class (As PluginTile extends Tile.class) to customize your tile. To see what methods there are, see src/net/codepixl/GLCraft/world/tile/Tile.java
 * To register the tile, in your main class of your plugin add a public variable for your tile, and add this line in the init method:
 
 `GLCraft.getGLCraft().getPluginManager().addTile(myTile);`
@@ -75,7 +75,7 @@ Your class should now look like this:
 
 # Adding items
 
-NOT YET!
+Coming soon!
 
 # Adding crafting recipes
 
