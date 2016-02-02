@@ -54,28 +54,34 @@ In order to register tiles in your plugin, you will not be using the Tile class,
 Your class should now look like this:
 
 	public class Main implements Plugin{
-	
+		
+		public YOURTILECLASSHERE myTile = new YOURTILECLASSHERE();
+		
 		@Override
 		public void init() {
-                    asd
+			GLCraft.getGLCraft().getPluginManager().addTile(myTile);
 		}
 		
-		public static void main(String[] args){
-			GLCraft.devEnvironment(new Main());
+		public static void main(String[] args) throws IOException{
+			GLCraft.devEnvironment(new Main(),false);
 		}
 	
 		@Override
 		public void update() {
-
+			
 		}
 	
 	}
+
+# Adding items
+
+NOT YET!
 
 # Adding crafting recipes
 
 To add a crafting recipe, in your init() method, add this:
 
-` CraftingManager.addRecipe(a,b,c,d,r) `
+` CraftingManager.addRecipe(new Recipe(a,b,c,d,r)) `
 
 Where a,b,c,d and r are all ItemStacks, and the recipe will look like this:
 
@@ -88,9 +94,30 @@ makes
 | **R** |
 |:-:|
 
-If you do not want an item in a slot, just do `new ItemStack();`.
+To make an ItemStack with nothing in it, do `new ItemStack()`
 
-To make an ItemStack with an item, do `new ItemStack(Item.ANITEMHERE)`
+To make an ItemStack with an item already in the game, do `new ItemStack(Item.ANITEMHERE)`
+
+To make an ItemStack with a tile already in the game, do `new ItemStack(Tile.ATILEHERE)`
+
+To make an ItemStack with a custom item/tile, do `new ItemStack(the variable for your custom tile or item here)`
+
+To make an ItemStack have a count, do `new ItemStack(itemortile,count)`
+
+So, for example, a crafting recipe that looks like this:
+
+`new CraftingRecipe(new ItemStack(Tile.Grass), new ItemStack(Tile.Grass), new ItemStack(Tile.Grass), new ItemStack(), new ItemStack(myTile,54))`
+
+Would do this:
+
+| **Grass** | **Grass** |
+|---|---|
+| **Grass** |  |
+
+makes
+
+| **myTile** |
+|:-:|
 
 # Exporting your plugin
 
