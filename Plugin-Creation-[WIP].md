@@ -49,7 +49,9 @@ In order to register tiles in your plugin, you will not be using the Tile class,
 * You can override any method in Tile.class (As PluginTile extends Tile.class) to customize your tile.
 * To register the tile, in your main class of your plugin, add this line in the init method: `GLCraft.getGLCraft().getPluginManager().addTile(new YOURTILECLASSHERE());`
 
-As this API is in early stages, there is currently no way to make your tile generate naturally in the world, and as there is no crafting system, you cannot make it craftable. To place your new custom tile, press the 'P' key. It will open a dialog (It may pop up behind the GLCraft window) that you can enter the id of the tile you want to place down in. Your first tile's id will be 100 unless you also have other plugins loaded, in which case you can look at the console to see the id of your tile.
+# Adding crafting recipes
+
+[wip]
 
 # Exporting your plugin
 
