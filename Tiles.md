@@ -1,6 +1,8 @@
 # All you need to know about Tiles.
 
-###### By Spike11302000
+###### By Spike11302000 & Codepixl
+
+###### Todo: Add icons next to tiles
 
 ### Air
 * ID: 0
@@ -16,7 +18,7 @@
 
 ### Water
 * ID: 3
-* Info: I can't find any of in this world, How am i supposed live?
+* Info: I can't find any of in this world, How am I supposed live?
 
 ### Glass
 * ID: 4
@@ -56,7 +58,7 @@
 
 ### Bluestone
 * ID: 13
-* Info: Redstone is a wire... Wait Bluestone?. well i forgot my line.
+* Info: Redstone is a wire... Wait Bluestone?. Well, I forgot my line.
 
 ### Tnt
 * ID: 14
@@ -66,5 +68,11 @@
 * ID: 15
 * Info: Red glowly hot stuff.
 
+### Wood ![Wood](http://i.imgur.com/QLUrwGD.png)
+* ID: 16
+* Info: Wood planks.
+* Crafting Recipe:
 
-
+| <img src="http://i.imgur.com/F8KSdow.png" width="32px"/> | <img src="http://i.imgur.com/oYN16D3.jpg" width="32px"/> |
+|:----:|---|
+| <img src="http://i.imgur.com/oYN16D3.jpg" width="32px"/> | <img src="http://i.imgur.com/oYN16D3.jpg" width="32px"/> |
