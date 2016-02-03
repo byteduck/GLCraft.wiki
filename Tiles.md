@@ -2,8 +2,6 @@
 
 ###### By Spike11302000 & Codepixl
 
-###### Todo: Add icons next to tiles
-
 ### Air ![](https://raw.githubusercontent.com/Codepixl/GLCraft/master/res/textures/tiles/nothing.png)
 * ID: 0
 * Info: The magical stuff you need to live.
