@@ -55,7 +55,7 @@ Your class should now look like this:
 
 	public class Main implements Plugin{
 		
-		public YOURTILECLASSHERE myTile = new YOURTILECLASSHERE();
+		public YOURTILECLASSHERE myTile = new YOURTILECLASSHERE(this);
 		
 		@Override
 		public void init() {
