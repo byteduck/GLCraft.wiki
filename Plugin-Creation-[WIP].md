@@ -1,6 +1,6 @@
 # Preparing
 * Open eclipse and create a new project.
-* Download the GLCraft development kit from here: [Insert Link]
+* Download the GLCraft development kit from here: http://www.codepixl.net/GLCraft/DevKit
 * Add all of the jars in the **ROOT DIRECTORY** of the zip folder to the classpath. (To do this, copy these jars into the root directory of your project and then right click your project, then go to Properties > Java Build Path > Libraries and add them.)
 
 Now for the lwjgl natives. GLCraft will NOT run without these.
