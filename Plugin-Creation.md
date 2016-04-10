@@ -1,3 +1,9 @@
+# Prerequisites
+* A basic knowledge of Java
+* Eclipse IDE
+* JDK 7
+* A decent computer
+
 # Preparing
 * Open eclipse and create a new project.
 * Download the GLCraft development kit from here: http://www.codepixl.net/GLCraft/DevKit
@@ -45,7 +51,7 @@ There are also a few things to note:
 In order to register tiles in your plugin, you will not be using the Tile class, but rather the PluginTile class so that you do not have to worry about id collision with other plugins.
 
 * Create a new class somewhere called whatever you want and make it extend PluginTile.
-* Make sure to override the getName method to assign a name to your block. This will work best if the name does not have spaces.
+* Make sure to override the getName method to assign a name to your tile. This will work best if the name does not have spaces.
 * You can override any method in Tile.class (As PluginTile extends Tile.class) to customize your tile. To see what methods there are, see src/net/codepixl/GLCraft/world/tile/Tile.java
 * To register the tile, in your main class of your plugin add a public variable for your tile, and add this line in the init method:
 
@@ -72,6 +78,66 @@ Your class should now look like this:
 		}
 	
 	}
+
+# Tile textures
+
+Before creating any textures, do this:
+
+* If there isn't already, create a resource folder called "res" in your project. Do this by right clicking your project and going to new > Source Folder.
+
+* In the resource folder, create a package called textures.tiles
+
+### To create a Single texture tile
+
+* Create a texture for your tile. It should be 16x16.
+
+* Copy it to the textures.tiles package in the resource folder. The name of the texture should be the same name as your tile. **IT NEEDS TO BE ALL LOWERCASE.**
+
+### To create a Multi texture tile
+
+If you would like your tile to have different textures on each side (Such as the wood log tile), then do this.
+
+* Create as many textures as you need for your tile. They should be 16x16. You can have 1-6 textures (Because cubes have 6 sides.)
+
+* Put them all in the textures.tiles package in the resource folder. Name them whatever you like. **IT NEEDS TO BE ALL LOWERCASE.**
+
+* In your tile's class, add these two methods:
+
+		@Override
+		public boolean hasMultipleTextures(){
+			return true;
+		}
+		
+		@Override
+		public String[] getMultiTextureNames(){
+			return new String[]{
+				"bottom_texture",
+				"top_texture",
+				"side0_texture",
+				"side1_texture",
+				"side2_texture",
+				"side3_texture"
+			};
+		}
+
+* Replace bottom_texture, top_texture, and side#_texture with their respective texture names.
+
+### Make the tile have a different texture in the inventory
+
+If you would like your tile to have a different texture in the inventory (an icon), do this:
+
+* Make a 16x16 texture that will be the icon for your tile.
+
+* Put it in the textures.tiles package in the resource folder. Name it whatever you like. **IT NEEDS TO BE ALL LOWERCASE.**
+
+* In your tile's class, add this method:
+
+		@Override
+		public String getIconName(){
+			return "icon_name";
+		}
+
+* And replace icon_name with the texture name you would like.
 
 # Adding items
 
