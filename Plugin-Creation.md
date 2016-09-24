@@ -243,6 +243,15 @@ First, in the ROOT DIRECTORY of your project, create a new file called plugin.js
 
 (And then change the appropriate information)
 
-* Now export your plugin to a jar. Either don't include the libraries if your IDE has an option for that, or just select the option to put the libraries in a folder next to the jar and just ignore that folder.
+* Now export your plugin to a jar. To do this:
+ * Right click the project.
+ * Select export.
+ * Under Java, select the "JAR file" option. (Not runnable jar file)
+ * Select the following options:
+
+* ![](http://www.codepixl.net/GLCraft/glcraftexport.png)
+
+ * (Change the export directory, of course)
+ * Uncheck the "jar" and "natives" folder under your project to reduce size
+ * Click Finish
 * Move your plugin to the plugins folder, launch GLCraft, and if all goes well, it will load!
-***
