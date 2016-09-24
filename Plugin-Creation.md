@@ -243,11 +243,6 @@ First, in the ROOT DIRECTORY of your project, create a new file called plugin.js
 
 (And then change the appropriate information)
 
-* Open it up, and fill out all of the information in the blanks.
-* Then, in the "Bin Folder" space, click the browse button, and navigate to the bin folder of your plugin's project folder and select it. (This is where all of the compiled class files are.) 
-* Then, select the output directory.
-* Click build. The plugin will be outputted to [Selected directory]/[Name of plugin].glcp.
-* You can now add it to GLCraft using the plugin manager!
-
-Please note that .glcp files cannot be added directly to the plugins folder in the GLCraft folder and must be added using the plugin manager.
+* Now export your plugin to a jar. Either don't include the libraries if your IDE has an option for that, or just select the option to put the libraries in a folder next to the jar and just ignore that folder.
+* Move your plugin to the plugins folder, launch GLCraft, and if all goes well, it will load!
 ***
