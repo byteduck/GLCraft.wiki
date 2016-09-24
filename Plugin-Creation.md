@@ -3,6 +3,7 @@
 * Eclipse IDE
 * JDK 7
 * A decent computer
+* Take a look at [this example plugin.](https://github.com/Codepixl/Example-GLCraft-Plugin/tree/master/src/net/codepixl/ExamplePlugin)
 
 # Preparing
 * Open eclipse and create a new project.
@@ -24,12 +25,12 @@ Your class should now look like this:
 	public class Main implements Plugin{
 	
 		@Override
-		public void init() {
+		public void init() throws Recipe.InvalidRecipeException {
 
 		}
 		
 		public static void main(String[] args){
-			GLCraft.devEnvironment(new Main());
+			GLCraft.devEnvironment(new Main(), false);
 		}
 	
 		@Override
@@ -141,26 +142,82 @@ If you would like your tile to have a different texture in the inventory (an ico
 
 # Adding items
 
-Coming soon!
+As of 0.0.9, you can now add PluginItems.
+
+An example PluginItem:
+
+	public class MyItem extends PluginItem{
+		
+		public ExampleItem(Plugin p) {
+			super(p);
+		}
+	
+		@Override
+		public String getName(){
+			return "My Item";
+		}
+		
+	}
+
+The PluginItem can override all of the same methods that a regular Item can (see [here](https://github.com/Codepixl/GLCraft/blob/master/src/net/codepixl/GLCraft/world/item/Item.java))
+
+## Item Textures
+
+Adding a texture to an item is the same as adding a texture to a tile. The texture name for your item will be your item's name with all spaces replaced with underscores and lowercase. So, "My Item"'s texture name would be "my_item.png". Put your item's texture in res/textures/items.
 
 # Adding crafting recipes
 
-To add a crafting recipe, in your init() method, add this:
+Adding crafting recipes has been made easier in 0.0.9. To add a new recipe, int your init method, do this:
 
-` CraftingManager.addRecipe(new Recipe(a,b,c,d,r)) `
+	CraftingManager.addRecipe(new Recipe(result,recipe,items))
 
-Where a,b,c,d and r are all ItemStacks, and the recipe will look like this:
+Where "result" is an ItemStack representing the result of the recipe, "recipe" is either 2 or 3 strings representing the recipe, and "items" is a set of characters followed by ItemStacks that represent that character.
 
-| **A** | **B** |
+For example:
+
+	new Recipe(
+		new ItemStack(Item.Seeds),
+		"aab",
+		"b a",
+		"ccc",
+		'a', new ItemStack(Tile.Wood),
+		'b', new ItemStack(Item.Stick),
+		'c', new ItemStack(Tile.Grass)
+	);
+
+Would be a recipe for Seeds like this:
+
+| **Wood** | **Wood** | **Stick** |
+|---|---|---|
+| **Stick** |  | **Wood** |
+| **Grass** | **Grass** | **Grass** |
+
+And
+
+For example:
+
+	new Recipe(
+		new ItemStack(Item.Seeds),
+		"ab",
+		"c ",
+		'a', new ItemStack(Tile.Wood),
+		'b', new ItemStack(Item.Stick),
+		'c', new ItemStack(Tile.Grass)
+	);
+
+Would be a recipe for Seeds like this:
+
+| **Wood** | **Stick** |
 |---|---|
-| **C** | **D** |
+| **Grass** |  |
 
-makes
+And for a shapless recipe:
 
-| **R** |
-|:-:|
+	new Recipe(new ItemStack(Tile.Wood), new ItemStack(Tile.Grass), new ItemStack(Item.Seeds));
 
-To make an ItemStack with nothing in it, do `new ItemStack()`
+Would be a shapeless recipe for wood which requires Grass and Seeds.
+
+As for ItemStacks:
 
 To make an ItemStack with an item already in the game, do `new ItemStack(Item.ANITEMHERE)`
 
@@ -169,21 +226,6 @@ To make an ItemStack with a tile already in the game, do `new ItemStack(Tile.ATI
 To make an ItemStack with a custom item/tile, do `new ItemStack(the variable for your custom tile or item here)`
 
 To make an ItemStack have a count, do `new ItemStack(itemortile,count)`
-
-So, for example, a crafting recipe that looks like this:
-
-`new CraftingRecipe(new ItemStack(Tile.Grass), new ItemStack(Tile.Grass), new ItemStack(Tile.Grass), new ItemStack(), new ItemStack(myTile,54))`
-
-Would do this:
-
-| **Grass** | **Grass** |
-|---|---|
-| **Grass** |  |
-
-makes
-
-| **myTile** |
-|:-:|
 
 # Exporting your plugin
 
