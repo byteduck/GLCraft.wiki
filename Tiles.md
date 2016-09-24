@@ -22,15 +22,15 @@
 * ID: 4
 * Info: A clear thing of some sort.
 
-### Coal Ore ![](https://raw.githubusercontent.com/Codepixl/GLCraft/master/res/textures/tiles/coal.png)
+### Coal Ore ![](https://raw.githubusercontent.com/Codepixl/GLCraft/master/res/textures/tiles/coal_ore.png)
 * ID: 5
 * Info: The thing Santa gives if you been naughty.
 
-### Iron Ore ![](https://raw.githubusercontent.com/Codepixl/GLCraft/master/res/textures/tiles/iron.png)
+### Iron Ore ![](https://raw.githubusercontent.com/Codepixl/GLCraft/master/res/textures/tiles/iron_ore.png)
 * ID: 6
 * Info: Just some of your old generic iron.
 
-### Gold Ore ![](https://raw.githubusercontent.com/Codepixl/GLCraft/master/res/textures/tiles/gold.png)
+### Gold Ore ![](https://raw.githubusercontent.com/Codepixl/GLCraft/master/res/textures/tiles/gold_ore.png)
 * ID: 7
 * Info:  Your finest gold ever.
 
