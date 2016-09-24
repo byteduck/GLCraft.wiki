@@ -231,8 +231,19 @@ To make an ItemStack have a count, do `new ItemStack(itemortile,count)`
 
 So you're probably wondering how you can actually export your plugin for distribution. It is actually quite simple to do this, using the GLCraftPluginBuilder jar that came in the dev kit zip. It will be in the "Builder" folder in the zip.
 
+First, in the ROOT DIRECTORY of your project, create a new file called plugin.json, and put this in it:
+
+	{
+		"pluginName":"MyPlugin",
+		"pluginVersion":"1",
+		"pluginDescription":"My Plugin",
+		"mainClass":"my.package.Main"
+		"GLCraftVersion":"0.0.9"
+	}
+
+(And then change the appropriate information)
+
 * Open it up, and fill out all of the information in the blanks.
-* In the "Main class" space, put the name of your main class in it including the package. (In the case of this example plugin, it would be net.codepixl.ExamplePlugin.Main) **Please note that it is case sensitive.**
 * Then, in the "Bin Folder" space, click the browse button, and navigate to the bin folder of your plugin's project folder and select it. (This is where all of the compiled class files are.) 
 * Then, select the output directory.
 * Click build. The plugin will be outputted to [Selected directory]/[Name of plugin].glcp.
