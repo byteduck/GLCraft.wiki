@@ -31,6 +31,7 @@ Your class should now look like this:
 		
 		public static void main(String[] args){
 			GLCraft.devEnvironment(new Main(), false);
+			//You can set that to true if you want to load the plugins in the GLCraft plugins folder.
 		}
 	
 		@Override
