@@ -229,8 +229,6 @@ To make an ItemStack have a count, do `new ItemStack(itemortile,count)`
 
 # Exporting your plugin
 
-So you're probably wondering how you can actually export your plugin for distribution. It is actually quite simple to do this, using the GLCraftPluginBuilder jar that came in the dev kit zip. It will be in the "Builder" folder in the zip.
-
 First, in the res folder of your project, create a new file called plugin.json, and put this in it:
 
 	{
