@@ -143,7 +143,7 @@ If you would like your tile to have a different texture in the inventory (an ico
 
 # Adding items
 
-As of 0.0.9, you can now add PluginItems.
+As of 0.0.9 (and newer), you can now add PluginItems.
 
 An example PluginItem:
 
@@ -168,7 +168,7 @@ Adding a texture to an item is the same as adding a texture to a tile. The textu
 
 # Adding crafting recipes
 
-Adding crafting recipes has been made easier in 0.0.9. To add a new recipe, int your init method, do this:
+Adding crafting recipes has been made easier in 0.0.9 (and newer). To add a new recipe, int your init method, do this:
 
 	CraftingManager.addRecipe(new Recipe(result,recipe,items))
 
@@ -237,7 +237,7 @@ First, in the res folder of your project, create a new file called plugin.json, 
 		"pluginVersion":"1",
 		"pluginDescription":"My Plugin",
 		"mainClass":"my.package.Main"
-		"GLCraftVersion":"0.0.9"
+		"GLCraftVersion":"0.1"
 	}
 
 (And then change the appropriate information)
